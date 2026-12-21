@@ -1,10 +1,10 @@
 # Tariff Calculator API — Examples
 
-Code samples for the [Tariff Calculator API](https://tariff.synnaxstudio.com/docs): estimate US import duties by HTS code and country of origin, including Section 301, Section 232 and other Chapter 99 tariffs, plus MPF and HMF.
+Code samples for the [Tariff Calculator API](https://tariffcalculator.app/docs): estimate US import duties by HTS code and country of origin, including Section 301, Section 232 and other Chapter 99 tariffs, plus MPF and HMF.
 
-- **Try it without code:** https://tariff.synnaxstudio.com/calculator
-- **Current US tariff measures:** https://tariff.synnaxstudio.com/us-tariffs
-- **Full API docs:** https://tariff.synnaxstudio.com/docs
+- **Try it without code:** https://tariffcalculator.app/calculator
+- **Current US tariff measures:** https://tariffcalculator.app/us-tariffs
+- **Full API docs:** https://tariffcalculator.app/docs
 
 ## Setup
 
@@ -14,7 +14,7 @@ API access is a **Business Plan** feature (2,500 calls per monthly billing cycle
 export TARIFF_API_KEY="YOUR_UNIQUE_API_KEY"
 ```
 
-All requests go to `https://tariff.synnaxstudio.com` with the key in the `X-API-Key` header.
+All requests go to `https://tariffcalculator.app` with the key in the `X-API-Key` header.
 
 ## Examples
 
@@ -80,4 +80,4 @@ Example response (abridged):
 | 429 | Monthly API quota exceeded |
 | 500 | Server error |
 
-Built by [Synnax Studio Ltd](https://tariff.synnaxstudio.com). Rates come from the official USITC Harmonized Tariff Schedule.
+Built by [Synnax Studio Ltd](https://tariffcalculator.app). Rates come from the official USITC Harmonized Tariff Schedule.
